@@ -1,0 +1,18 @@
+{
+ "version": "v1.2",
+ "date": "2026-12-23",
+ "game": "Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan) / SLPM-65047 / PS2 (ISO)",
+ "asset": "CapcomVsSNK2_PS2_KO_v1.2.xdelta",
+ "asset_size": 5622617,
+ "asset_sha256": "57cdb32834c3e50b57e3c744d43cd2da0c3b9afef03b43ea1d73145af466f5a7",
+ "xdelta_options": "xdelta3 -e -0 -S none (no compression, no secondary compression)",
+ "source_iso_size": 223936512,
+ "source_iso_md5": "9a05eeb10c0e06d16ee3c9ecbf6f0384",
+ "source_iso_sha1": "0a0cc8964c4ad776da092126b3158e0f7bfab9bf",
+ "source_iso_sha256": "34051266d26f584b9a7f81618a6625d13c53ae43986f1f02b7f91f8308026704",
+ "output_iso_size": 223936512,
+ "output_iso_md5": "21e44e07b665728332691376fab95237",
+ "output_iso_sha1": "95a4996b01138f16540894911bc5ee7008872d7b",
+ "output_iso_sha256": "c79616e22a3ad06bcfd0d95f0e3d73ccc39e0ef8edc738a5d6e92e6157c3a886",
+ "output_pcsx2_crc": "5A3831EE"
+}
