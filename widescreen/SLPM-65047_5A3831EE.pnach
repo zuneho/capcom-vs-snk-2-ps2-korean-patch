@@ -1,0 +1,59 @@
+gametitle=Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan) [Korean] (SLPM-65047)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=nemesis2000 (한글판 이식, 배경 빈틈 보정: snake759494)
+description=대전 화면을 16:9로 넓힙니다. 한글판 전용(CRC 5A3831EE).
+// 캐릭터 카메라: 가로 시야 4/3배
+patch=1,EE,00143224,word,3C023FAA
+// 캐릭터 그림: 가로 0.75배
+patch=1,EE,00125030,word,AC83003C
+patch=1,EE,00125034,word,3C033F40
+patch=1,EE,00125038,word,03E00008
+patch=1,EE,0012503C,word,AC830000
+// 화면 밖 잘라내기 범위를 16:9로
+patch=1,EE,0012492C,word,3C023FE3
+// 추가 코드: 스테이지별 배경 시야, 카메라 제한
+patch=1,EE,000FFF00,word,8FA80040
+patch=1,EE,000FFF04,word,3C090018
+patch=1,EE,000FFF08,word,2529916C
+patch=1,EE,000FFF0C,word,15090009
+patch=1,EE,000FFF10,word,3C093F80
+patch=1,EE,000FFF14,word,8388A984
+patch=1,EE,000FFF18,word,2D09000B
+patch=1,EE,000FFF1C,word,11200005
+patch=1,EE,000FFF20,word,3C093FAA
+patch=1,EE,000FFF24,word,00084080
+patch=1,EE,000FFF28,word,3C090010
+patch=1,EE,000FFF2C,word,01284821
+patch=1,EE,000FFF30,word,8D29FF70
+patch=1,EE,000FFF34,word,44897800
+patch=1,EE,000FFF38,word,080491DC
+patch=1,EE,000FFF3C,word,00000000
+patch=1,EE,000FFF40,word,00E63021
+patch=1,EE,000FFF44,word,28C8008C
+patch=1,EE,000FFF48,word,15000003
+patch=1,EE,000FFF4C,word,28C8FF75
+patch=1,EE,000FFF50,word,03E00008
+patch=1,EE,000FFF54,word,2406008B
+patch=1,EE,000FFF58,word,11000002
+patch=1,EE,000FFF5C,word,00000000
+patch=1,EE,000FFF60,word,2406FF75
+patch=1,EE,000FFF64,word,03E00008
+patch=1,EE,000FFF68,word,00000000
+// 스테이지별 배경 가로 시야 배율
+patch=1,EE,000FFF70,word,3FAAAAAB
+patch=1,EE,000FFF74,word,3FAAAAAB
+patch=1,EE,000FFF78,word,3F8AE148
+patch=1,EE,000FFF7C,word,3FA147AE
+patch=1,EE,000FFF80,word,3F9851EC
+patch=1,EE,000FFF84,word,3F9147AE
+patch=1,EE,000FFF88,word,3F88F5C3
+patch=1,EE,000FFF8C,word,3F9147AE
+patch=1,EE,000FFF90,word,3F928F5C
+patch=1,EE,000FFF94,word,3F8D70A4
+patch=1,EE,000FFF98,word,3FAAAAAB
+// 배경 카메라
+patch=1,EE,00142FC8,word,0C03FFC0
+// 카메라 가로 이동
+patch=1,EE,00145F78,word,0C03FFD0

@@ -14,5 +14,9 @@
  "output_iso_md5": "21e44e07b665728332691376fab95237",
  "output_iso_sha1": "95a4996b01138f16540894911bc5ee7008872d7b",
  "output_iso_sha256": "c79616e22a3ad06bcfd0d95f0e3d73ccc39e0ef8edc738a5d6e92e6157c3a886",
- "output_pcsx2_crc": "5A3831EE"
+ "output_pcsx2_crc": "5A3831EE",
+ "widescreen_asset": "SLPM-65047_5A3831EE.pnach",
+ "widescreen_asset_size": 2129,
+ "widescreen_asset_sha256": "08ba90f38365a79b49ca23c883c86864a59caaac19ce57ef13b506e9c83c80d7",
+ "widescreen_added": "2026-12-24"
 }

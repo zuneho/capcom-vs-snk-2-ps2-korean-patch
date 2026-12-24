@@ -3,7 +3,7 @@
 import subprocess,sys,os,time,glob,zipfile,struct,ctypes,socket
 import ctypes.wintypes as W
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EMU=os.path.join(ROOT,'work','emu');EXE=os.path.join(EMU,'pcsx2-cvs2.exe');PIDF=os.path.join(EMU,'emu.pid');PORT=28477
+EMU=os.path.join(ROOT,'work',os.environ.get('CVS_EMU','emu'));EXE=os.path.join(EMU,'pcsx2-cvs2.exe');PIDF=os.path.join(EMU,'emu.pid');PORT=int(os.environ.get('CVS_PORT','28477'))
 u=ctypes.windll.user32;g=ctypes.windll.gdi32
 u.PostMessageW.argtypes=[W.HWND,W.UINT,W.WPARAM,W.LPARAM]
 for f in (u.GetWindowThreadProcessId,u.IsWindowVisible,u.ShowWindow,u.PrintWindow,u.GetDC,u.EnumChildWindows,u.GetClientRect):f.argtypes=None

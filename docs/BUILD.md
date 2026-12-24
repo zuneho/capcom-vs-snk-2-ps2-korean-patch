@@ -37,6 +37,14 @@ python -X utf8 tools/build.py   # 한글판 ISO 생성
 xdelta3 -e -f -0 -S none -s 'Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan).iso' 'Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan) (Korean).iso' CapcomVsSNK2_PS2_KO_v1.2.xdelta
 ```
 
+## 와이드 패치 만들기
+
+한글판 ISO를 만든 뒤 실행합니다. CRC가 바뀌면 파일 이름도 바뀌므로 새 판을 낼 때마다 다시 만들어 함께 배포합니다.
+
+```powershell
+python -X utf8 tools/widescreen.py   # widescreen/SLPM-65047_<CRC>.pnach
+```
+
 ## 확인용 도구
 
 `emu.py`는 PCSX2를 화면 밖에서 실행해 조작·촬영하는 데, `gal.py`와 `view.py`는 게임 그림을 살펴보는 데 쓴 도구입니다. 빌드에 `emu.py`와 `gal.py`는 필요하지 않습니다.
