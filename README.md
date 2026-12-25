@@ -1,5 +1,7 @@
 # 캡콤 vs SNK 2 PS2 한글패치
 
+> 이 저장소는 [snake759494/capcom-vs-snk-2-ps2-korean-patch](https://github.com/snake759494/capcom-vs-snk-2-ps2-korean-patch) 의 포크입니다. 드림캐스트판 이식은 [dreamcast/](dreamcast/README.md) 에 있고, 아래는 원 저장소의 PS2판 설명입니다.
+
 PS2 일본판 **캡콤 vs SNK 2 밀리어네어 파이팅 2001(CAPCOM VS. SNK 2 MILLIONAIRE FIGHTING 2001, SLPM-65047)**용 비공식 한국어 패치입니다. 승리 대사와 엔딩, 커맨드 리스트, 메뉴, 그림 글자, 통신 이용 규약까지 한국어로 바꿨습니다. 모든 문장은 직접 번역했습니다. 현재 배포판은 **v1.2 (2026-12-23)**입니다.
 
 [패치 다운로드](https://github.com/snake759494/capcom-vs-snk-2-ps2-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
