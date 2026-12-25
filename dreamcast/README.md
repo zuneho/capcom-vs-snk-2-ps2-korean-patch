@@ -40,6 +40,16 @@ python dreamcast/build.py --gdi <원본 폴더> --font-donor <S20RM04.BIN> --out
 
 원본 폴더는 읽기만 하고, `--out` 에 한글판 GDI 한 벌을 만듭니다.
 
+## 패처 exe
+
+`patcher/` 는 xdelta 패치를 더블클릭으로 적용하는 창 프로그램입니다. 원본 `.gdi` 를 고르면 새 폴더에 한글판을 만듭니다.
+
+```
+python dreamcast/patcher/build_exe.py <track03.xdelta> --xdelta3 <xdelta3.exe> --out <Patcher.exe>
+```
+
+xdelta3 3.1.0 (© Joshua MacDonald, Apache License 2.0, https://github.com/jmacd/xdelta)을 exe 안에 넣습니다.
+
 ## 범위
 
 한글: 승리·데모·엔딩 대사, 커맨드 리스트, 오프라인 메뉴와 안내, 옵션 화면, 그루브 설명과 기술 이름,
